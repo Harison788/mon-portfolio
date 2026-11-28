@@ -7,6 +7,7 @@ import Projects from "./components/Projects";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import WaveDivider from "./components/WaveDivider";
 import "./App.css";
 
 export default function App() {
@@ -32,10 +33,15 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <WaveDivider />
         <About />
+        <WaveDivider flip />
         <Skills />
+        <WaveDivider />
         <Projects />
+        <WaveDivider flip />
         <Education />
+        <WaveDivider />
         <Contact />
       </main>
       <Footer />

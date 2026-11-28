@@ -4,6 +4,13 @@ export default function Hero() {
   return (
     <section id="hero" className="hero">
       <div className="hero__bg" />
+      <svg className="hero__sparkles" aria-hidden="true" viewBox="0 0 800 600" preserveAspectRatio="none">
+        <g className="sparkle sparkle--1"><path d="M50,80 L54,92 L66,96 L54,100 L50,112 L46,100 L34,96 L46,92 Z" fill="var(--primary)" opacity="0.6" /></g>
+        <g className="sparkle sparkle--2"><path d="M720,120 L724,132 L736,136 L724,140 L720,152 L716,140 L704,136 L716,132 Z" fill="var(--accent)" opacity="0.5" /></g>
+        <g className="sparkle sparkle--3"><path d="M680,480 L683,489 L692,492 L683,495 L680,504 L677,495 L668,492 L677,489 Z" fill="var(--primary-2)" opacity="0.4" /></g>
+        <g className="sparkle sparkle--4"><circle cx="120" cy="400" r="3" fill="var(--primary)" opacity="0.3" /></g>
+        <g className="sparkle sparkle--5"><circle cx="600" cy="60" r="2" fill="var(--accent)" opacity="0.4" /></g>
+      </svg>
       <div className="hero__content">
         <div className="hero__avatar">
           <img src={`${import.meta.env.BASE_URL}avatar.svg`} alt={`${person.firstName} ${person.lastName}`} />

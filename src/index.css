@@ -100,7 +100,26 @@ img { max-width: 100%; display: block; }
   .navbar__link { text-align: left; padding: 0.75rem 0; border-radius: 0; border-bottom: 1px solid var(--border); }
 }
 
-/* Hero */
+.hero__sparkles {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+.sparkle {
+  animation: sparkleTwinkle 3s ease-in-out infinite;
+}
+.sparkle--1 { animation-delay: 0s; }
+.sparkle--2 { animation-delay: 0.7s; }
+.sparkle--3 { animation-delay: 1.4s; }
+.sparkle--4 { animation-delay: 0.3s; }
+.sparkle--5 { animation-delay: 1.1s; }
+@keyframes sparkleTwinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
 .hero {
   position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center;
   padding: 7rem 1.5rem 4rem; overflow: hidden;
@@ -427,7 +446,19 @@ img { max-width: 100%; display: block; }
   .hero { padding: 6rem 1rem 3rem; }
 }
 
-/* ---------- Animations ---------- */
+.wave-divider {
+  width: 100%;
+  height: 60px;
+  overflow: hidden;
+  line-height: 0;
+}
+.wave-divider svg {
+  width: 100%;
+  height: 100%;
+}
+.wave-divider--flip {
+  transform: scaleY(-1);
+}
 .reveal {
   opacity: 0;
   transform: translateY(30px);
