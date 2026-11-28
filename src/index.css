@@ -534,3 +534,24 @@ img { max-width: 100%; display: block; }
   0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
   50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
 }
+
+/* ---------- Anime Decorations ---------- */
+.anime-decorations {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+.deco {
+  position: absolute;
+  animation: floatDeco 4s ease-in-out infinite;
+}
+.deco--dolphin { top: 15%; left: 5%; animation-delay: 0s; }
+.deco--turtle { bottom: 20%; right: 8%; animation-delay: 1s; }
+.deco--boat { top: 10%; right: 12%; animation-delay: 0.5s; }
+.deco--cat { bottom: 15%; left: 10%; animation-delay: 1.5s; }
+@keyframes floatDeco {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+}

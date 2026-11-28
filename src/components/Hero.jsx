@@ -1,9 +1,11 @@
 import { person } from "../data";
+import AnimeDecorations from "./AnimeDecorations";
 
 export default function Hero() {
   return (
     <section id="hero" className="hero">
       <div className="hero__bg" />
+      <AnimeDecorations />
       <svg className="hero__sparkles" aria-hidden="true" viewBox="0 0 800 600" preserveAspectRatio="none">
         <g className="sparkle sparkle--1"><path d="M50,80 L54,92 L66,96 L54,100 L50,112 L46,100 L34,96 L46,92 Z" fill="var(--primary)" opacity="0.6" /></g>
         <g className="sparkle sparkle--2"><path d="M720,120 L724,132 L736,136 L724,140 L720,152 L716,140 L704,136 L716,132 Z" fill="var(--accent)" opacity="0.5" /></g>
