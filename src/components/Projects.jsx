@@ -2,7 +2,7 @@ import { projects } from "../data";
 
 export default function Projects() {
   return (
-    <section id="projects" className="section">
+    <section id="projects" className="section reveal">
       <div className="container">
         <div className="section__head">
           <p className="section__kicker">Projets</p>

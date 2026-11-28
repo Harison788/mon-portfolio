@@ -30,16 +30,12 @@ export const skills = [
     items: ["Python", "Java", "JavaScript", "PHP", "C"],
   },
   {
-    category: "Concepts",
-    items: ["Programmation orientée objet (POO) avancée"],
-  },
-  {
     category: "Développement Front-end",
     items: ["HTML", "CSS", "JavaScript", "React"],
   },
   {
     category: "Développement Back-end",
-    items: ["Laravel", "Node.js", "Express", "Spring Boot", "Java EE", "Django"],
+    items: ["Node.js", "Express", "Spring Boot", "Java EE", "Django", "Laravel"],
   },
   {
     category: "Bases de données",
@@ -59,19 +55,11 @@ export const projects = [
   {
     title: "SOPAC",
     role: "Développeur Full-Stack / Concepteur Logiciel",
-    period: "Projet de fin d'études — Licence 2",
+    period: "Projet de fin d'année — Licence 2",
     image: "/sopac.png",
     description:
       "Conception d'une application web pour les pêcheurs artisanaux de Madagascar : modélisation du système avec des diagrammes UML, interface dynamique développée avec React, serveur d'API robuste avec Node.js, intégrant le calcul d'itinéraires maritimes et le suivi des captures. Gestion de projet organisée via Trello.",
     tech: ["React", "Node.js", "UML", "Trello", "API REST", "Agile"],
-  },
-  {
-    title: "Vanilla",
-    role: "Développeur Full-Stack",
-    period: "Projet individuel — cours Framework PHP",
-    description:
-      "Conception d'une plateforme web de gestion d'exploitation de vanille Bourbon avec Laravel et PHP orienté objet : traçabilité des lots, suivi de la transformation (affinage, échaudage) et contrôle qualité.",
-    tech: ["Laravel", "PHP", "POO", "Framework PHP"],
   },
   {
     title: "TantsahaConnect",

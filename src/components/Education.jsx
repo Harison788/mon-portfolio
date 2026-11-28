@@ -2,7 +2,7 @@ import { education } from "../data";
 
 export default function Education() {
   return (
-    <section id="education" className="section section--alt">
+    <section id="education" className="section section--alt reveal">
       <div className="container">
         <div className="section__head">
           <p className="section__kicker">Parcours</p>

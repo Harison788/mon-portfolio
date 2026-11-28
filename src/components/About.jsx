@@ -2,7 +2,7 @@ import { person, about, qualities, interests, languages } from "../data";
 
 export default function About() {
   return (
-    <section id="about" className="section">
+    <section id="about" className="section reveal">
       <div className="container">
         <div className="about__hero">
           <div className="about__hero-image">

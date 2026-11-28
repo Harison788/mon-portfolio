@@ -2,7 +2,7 @@ import { person, socials } from "../data";
 
 export default function Contact() {
   return (
-    <section id="contact" className="section">
+    <section id="contact" className="section reveal">
       <div className="container">
         <div className="section__head">
           <p className="section__kicker">Contact</p>
