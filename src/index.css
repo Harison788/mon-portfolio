@@ -341,10 +341,12 @@ img { max-width: 100%; display: block; }
 }
 .skill-card__items { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .skill-pill {
+  display: inline-flex; align-items: center; gap: 0.4rem;
   font-size: 0.85rem; padding: 0.35rem 0.75rem; border-radius: 8px;
   background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
   transition: border-color 0.2s, color 0.2s;
 }
+.skill-pill__icon { width: 18px; height: 18px; object-fit: contain; flex: none; }
 .skill-pill:hover { border-color: var(--primary); color: var(--primary); }
 
 .project-card__image {
@@ -486,7 +488,7 @@ img { max-width: 100%; display: block; }
 }
 
 /* Timeline */
-.timeline { position: relative; max-width: 860px; margin: 0 auto; padding-left: 2rem; }
+.timeline { position: relative; max-width: 760px; margin: 0 auto; padding-left: 2rem; }
 .timeline::before {
   content: ""; position: absolute; left: 9px; top: 0; bottom: 0; width: 2px;
   background: linear-gradient(180deg, var(--primary), var(--border));
@@ -498,7 +500,6 @@ img { max-width: 100%; display: block; }
   background: var(--primary); box-shadow: 0 0 0 4px #fff, 0 0 0 5px var(--primary);
   transform: translateX(4px);
 }
-.timeline__content { padding: 1.75rem 1.85rem; }
 .timeline__content h3 { font-family: var(--font-heading); font-size: 1.28rem; margin: 0 0 0.35rem; color: var(--text); }
 .timeline__school { color: var(--primary); font-weight: 500; font-size: 1.02rem; margin: 0 0 0.25rem; }
 .timeline__period { color: var(--text-soft); font-size: 0.95rem; margin: 0; font-style: italic; }

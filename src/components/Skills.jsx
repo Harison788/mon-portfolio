@@ -1,4 +1,4 @@
-import { skills } from "../data";
+import { skills, skillIcons } from "../data";
 
 export default function Skills() {
   return (
@@ -15,7 +15,10 @@ export default function Skills() {
               <h3>{g.category}</h3>
               <div className="skill-card__items">
                 {g.items.map((it) => (
-                  <span key={it} className="skill-pill">{it}</span>
+                  <span key={it} className="skill-pill">
+                    <img src={`${import.meta.env.BASE_URL}logos/${skillIcons[it] || "generic"}.svg`} alt="" className="skill-pill__icon" loading="lazy" />
+                    {it}
+                  </span>
                 ))}
               </div>
             </div>
