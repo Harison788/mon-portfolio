@@ -11,15 +11,15 @@ export default function Education() {
 
         <div className="timeline">
           {education.map((e, i) => {
-            const parts = e.degree.split(" — ");
-            const isLicenceYear = /^(1ère|2ème|3ème) année/i.test(e.degree);
+            const numeral = e.degree.match(/^\d+/)?.[0] ?? "";
+            const restPhrase = e.degree.replace(/^\d+/, "").trim();
             return (
               <div key={i} className="timeline__item">
                 <div className="timeline__dot" />
                 <div className="timeline__content card">
                   <h3>
-                    {isLicenceYear ? <span className="timeline__year">{parts[0]}</span> : parts[0]}
-                    {parts.length > 1 ? ` — ${parts.slice(1).join(" — ")}` : ""}
+                    {numeral ? <span className="timeline__year">{numeral}</span> : null}
+                    {restPhrase}
                   </h3>
                   <p className="timeline__school">{e.school}</p>
                   <p className="timeline__period">{e.period}</p>
