@@ -73,6 +73,26 @@ export const projects = [
     tech: ["React", "Node.js", "Agile", "Conception technique"],
   },
   {
+    title: "GeniusKids — Les Petits Curieux",
+    role: "Développeuse Front-end / Full-Stack",
+    period: "Projet personnel — 2026",
+    image: "/geniuskids.png",
+    link: "https://harison788.github.io/geniuskids-demo/",
+    description:
+      "Application ludo-éducative pour les enfants de 4 à 11 ans : quiz de maths, memory, comptage, kakuro, puzzle, piano, échecs, sudoku et mots croisés. Interface en Vue 3, API Django REST et progression sauvegardée sans inscription, avec un mode PWA installable.",
+    tech: ["Vue 3", "Django", "API REST", "PWA", "Vite"],
+  },
+  {
+    title: "Lavanila — Traçabilité de la vanille",
+    role: "Développeuse Full-Stack",
+    period: "Projet académique — 2026",
+    image: "/lavanila.png",
+    link: "https://harison788.github.io/lavanila-demo/",
+    description:
+      "Application de gestion et de traçabilité d'une exploitation de vanille : parcelles, campagnes, récoltes, lots, étapes de transformation, contrôles qualité, stocks, exports et rapports. Développée avec Laravel, Blade et MySQL, avec une gestion des rôles et l'isolation des données par exploitation.",
+    tech: ["Laravel", "PHP", "MySQL", "Blade", "Tailwind CSS"],
+  },
+  {
     title: "AVE — Organisation d'événements",
     role: "Assistante à l'organisation",
     period: "Expérience associative",
