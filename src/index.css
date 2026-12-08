@@ -500,9 +500,10 @@ img { max-width: 100%; display: block; }
   background: var(--primary); box-shadow: 0 0 0 4px #fff, 0 0 0 5px var(--primary);
   transform: translateX(4px);
 }
-.timeline__content h3 { font-family: var(--font-heading); font-size: 1.28rem; margin: 0 0 0.35rem; color: var(--text); }
-.timeline__school { color: var(--primary); font-weight: 500; font-size: 1.02rem; margin: 0 0 0.25rem; }
-.timeline__period { color: var(--text-soft); font-size: 0.95rem; margin: 0; font-style: italic; }
+.timeline__content h3 { font-family: var(--font-heading); font-size: 1.1rem; margin: 0 0 0.3rem; color: var(--text); }
+.timeline__year { font-size: 1.9rem; font-weight: 700; color: var(--primary); }
+.timeline__school { color: var(--primary); font-weight: 500; font-size: 0.95rem; margin: 0 0 0.2rem; }
+.timeline__period { color: var(--text-soft); font-size: 0.85rem; margin: 0; font-style: italic; }
 
 /* Contact */
 .contact__grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem; align-items: start; }
