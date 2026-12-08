@@ -376,6 +376,8 @@ img { max-width: 100%; display: block; }
 .project-card--clickable {
   cursor: pointer;
   position: relative;
+  color: inherit;
+  text-decoration: none;
 }
 .project-card__image { position: relative; }
 .project-card__overlay {

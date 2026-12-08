@@ -29,40 +29,48 @@ export default function Projects() {
         </div>
 
         <div className="projects__grid">
-          {projects.map((p) => (
-            <article
-              key={p.title}
-              className="card project-card project-card--clickable"
-              role="button"
-              tabIndex={0}
-              aria-label={`Ouvrir le projet ${p.title}`}
-              onClick={() => setActive(p)}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  setActive(p);
-                }
-              }}
-            >
-              {p.image && (
-                <div className="project-card__image">
-                  <img src={imgSrc(p)} alt={`Aperçu du projet ${p.title}`} />
-                  <span className="project-card__overlay">Voir le projet →</span>
+          {projects.map((p) => {
+            const Wrapper = p.link ? "a" : "article";
+            return (
+              <Wrapper
+                key={p.title}
+                className="card project-card project-card--clickable"
+                {...(p.link
+                  ? { href: p.link, target: "_blank", rel: "noreferrer" }
+                  : {
+                      role: "button",
+                      tabIndex: 0,
+                      onClick: () => setActive(p),
+                      onKeyDown: (e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          setActive(p);
+                        }
+                      },
+                    })}
+              >
+                {p.image && (
+                  <div className="project-card__image">
+                    <img src={imgSrc(p)} alt={`Aperçu du projet ${p.title}`} />
+                    <span className="project-card__overlay">
+                      {p.link ? "Ouvrir le projet ↗" : "Voir le projet →"}
+                    </span>
+                  </div>
+                )}
+                <div className="project-card__head">
+                  <h3>{p.title}</h3>
+                  <span className="project-card__role">{p.role}</span>
                 </div>
-              )}
-              <div className="project-card__head">
-                <h3>{p.title}</h3>
-                <span className="project-card__role">{p.role}</span>
-              </div>
-              <p className="project-card__period">{p.period}</p>
-              <p className="project-card__desc">{p.description}</p>
-              <div className="project-card__tech">
-                {p.tech.map((t) => (
-                  <span key={t} className="tech-tag">{t}</span>
-                ))}
-              </div>
-            </article>
-          ))}
+                <p className="project-card__period">{p.period}</p>
+                <p className="project-card__desc">{p.description}</p>
+                <div className="project-card__tech">
+                  {p.tech.map((t) => (
+                    <span key={t} className="tech-tag">{t}</span>
+                  ))}
+                </div>
+              </Wrapper>
+            );
+          })}
         </div>
       </div>
 
