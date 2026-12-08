@@ -22,7 +22,7 @@ export const socials = [
   { label: "GitHub", href: "https://github.com/Harison788", icon: "GH" },
 ];
 
-export const about = `Étudiante en L3 Services Informatiques aux Organisations, je souhaite mettre mes compétences en pratique dans le cadre d'un stage professionnalisant. Motivée, curieuse et organisée, je suis désireuse d'apprendre, de relever de nouveaux défis et de contribuer activement aux projets de votre entreprise.`;
+export const about = `Étudiante en L3 Services Informatiques aux Organisations, je souhaite mettre mes compétences en pratique dans le cadre d'un stage professionnalisant. Curieuse et organisée, je suis désireuse d'apprendre, de relever de nouveaux défis et de contribuer activement aux projets de votre entreprise.`;
 
 export const skills = [
   {
@@ -35,7 +35,7 @@ export const skills = [
   },
   {
     category: "Développement Back-end",
-    items: ["Node.js", "Express", "Spring Boot", "Java EE", "Django", "Laravel"],
+    items: ["Node.js", "Express", "Spring Boot", "Java EE", "Django", "Laravel", "Inertia.js"],
   },
   {
     category: "Bases de données",
@@ -43,7 +43,7 @@ export const skills = [
   },
   {
     category: "Outils & Méthodes",
-    items: ["Git", "GitHub", "Docker", "UML", "Merise", "Agile", "Android Studio", "VS Code", "Eclipse", "draw.io"],
+    items: ["Git", "GitHub", "Docker", "UML", "Merise", "Agile", "Android Studio", "VS Code", "Eclipse", "draw.io", "QGIS"],
   },
   {
     category: "Design & Montage",
@@ -132,7 +132,7 @@ export const languages = [
   { name: "Allemand", level: "Intermédiaire" },
 ];
 
-export const interests = ["Jeux vidéo", "Photographie", "Lecture", "Écriture", "Voyage"];
+export const interests = ["Jeux vidéo", "Photographie", "Lecture", "Écriture", "Voyage", "Cuisine", "Scrapbooking"];
 
 export const qualities = ["Adaptabilité", "Communication", "Travail d'équipe", "Curiosité", "Autonomie"];
 

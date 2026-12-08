@@ -11,9 +11,7 @@ export default function About() {
             </div>
           </div>
           <div className="about__hero-text">
-            <p className="section__kicker">À propos</p>
-            <h2 className="section__title">À propos</h2>
-            <p className="section__subtitle">Qui suis-je ?</p>
+            <h2 className="section__title">Qui suis-je ?</h2>
             <p className="about__lead">{about}</p>
             <p className="about__note">
               {person.subtitle} — {person.available}.
